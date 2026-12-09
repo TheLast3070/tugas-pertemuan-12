@@ -1,0 +1,1 @@
+psql -U postgres -d krs_124140135 -f query.sql
